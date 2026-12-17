@@ -23,7 +23,7 @@ The app, ready to install (the latest release, <https://github.com/acrylblends/0
 The apps are not signed yet. macOS: the first start is right-click > Open. Windows: SmartScreen may ask, More info > Run anyway.
 Linux: `sudo apt install ./ACRYL-ADE-linux-x64.deb`. On Windows and Linux ACRYL ADE uses the git on your machine.
 
-Or with the `acryl` command, which makes and runs it from source in `~/.acryl/ade`: `npx acryl ade` (browser) or `npx acryl ade --gui` (window).
+Or with the `acryl` command, which makes and runs it from source in `~/.acryl/ade`: `npx acryl ade` (browser) or `npx acryl ade --gui` (window). With Homebrew on macOS or Linux, `brew install acryl` installs the command (`brew upgrade acryl` updates it; [formula](https://formulae.brew.sh/formula/acryl)), and `acryl ade` / `acryl ade --gui` do the same without `npx`.
 
 
 ### Arch Linux and Omarchy
